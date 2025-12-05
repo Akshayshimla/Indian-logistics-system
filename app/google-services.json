@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "709878764149",
+    "project_id": "inls-259b4",
+    "storage_bucket": "inls-259b4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709878764149:android:a6c2f3017b5ee619685e3c",
+        "android_client_info": {
+          "package_name": "com.inls"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxZkc7L2B2RvVuJ6hC4OtGCudLeHFbDIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

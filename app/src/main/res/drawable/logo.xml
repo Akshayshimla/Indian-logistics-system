@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+    
+    <!-- Truck body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,54L72,54L72,36L24,36z" />
+    
+    <!-- Truck cabin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,54L84,54L84,42L72,42z" />
+    
+    <!-- Wheels -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,60m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,60m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    
+    <!-- Text "INLS" -->
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M32,48L32,42L36,42L36,48L32,48z" />
+    
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M40,48L40,42L44,42L44,48L40,48z" />
+    
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M48,48L48,42L52,42L52,48L48,48z" />
+    
+    <path
+        android:fillColor="#3F51B5"
+        android:pathData="M56,48L56,42L64,42L64,48L56,48z" />
+</vector>
